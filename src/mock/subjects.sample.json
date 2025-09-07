@@ -1,0 +1,105 @@
+{
+    "subjects": [
+        {
+            "id": 1,
+            "name": "Database Fundamentals",
+            "tasks": [
+                {
+                    "id": 101,
+                    "name": "Mid Term Test",
+                    "date": "2025-09-15",
+                    "time": "15:00",
+                    "week": 3
+                },
+                {
+                    "id": 102,
+                    "name": "Assignment 1",
+                    "date": "2025-09-18",
+                    "time": "23:59",
+                    "week": 3
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "name": "Software Engineering",
+            "tasks": [
+                {
+                    "id": 201,
+                    "name": "Project Proposal",
+                    "date": "2025-09-20",
+                    "time": "14:00",
+                    "week": 4
+                },
+                {
+                    "id": 202,
+                    "name": "Team Meeting",
+                    "date": "2025-09-21",
+                    "time": "10:00",
+                    "week": 4
+                },
+                {
+                    "id": 203,
+                    "name": "Code Review",
+                    "date": "2025-09-22",
+                    "time": "15:00",
+                    "week": 4
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "name": "Data Structures",
+            "tasks": [
+                {
+                    "id": 301,
+                    "name": "Lab Exercise 2",
+                    "date": "2025-09-22",
+                    "time": "17:00",
+                    "week": 4
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "name": "Web Development",
+            "tasks": [
+                {
+                    "id": 401,
+                    "name": "Frontend Quiz",
+                    "date": "2025-09-25",
+                    "time": "14:00",
+                    "week": 5
+                },
+                {
+                    "id": 402,
+                    "name": "Backend Assignment",
+                    "date": "2025-09-26",
+                    "time": "23:59",
+                    "week": 5
+                },
+                {
+                    "id": 403,
+                    "name": "Group Presentation",
+                    "date": "2025-09-27",
+                    "time": "10:00",
+                    "week": 5
+                },
+                {
+                    "id": 404,
+                    "name": "Final Project Demo",
+                    "date": "2025-09-28",
+                    "time": "15:00",
+                    "week": 5
+                },
+                {
+                    "id": 405,
+                    "name": "Documentation",
+                    "date": "2025-09-29",
+                    "time": "23:59",
+                    "week": 5
+                }
+            ]
+        }
+    ]
+}

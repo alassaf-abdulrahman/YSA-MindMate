@@ -1,0 +1,61 @@
+{
+    "todo": [
+        {
+            "id": "t1",
+            "title": "Math Assignment",
+            "desc": "Complete exercises 1-10 on page 45",
+            "subject": "Calculus II",
+            "due": "2025-09-20",
+            "priority": "high"
+        },
+        {
+            "id": "t2",
+            "title": "Chem Quiz",
+            "desc": "Study chapters 3-5 for upcoming quiz",
+            "subject": "Chemistry 101",
+            "due": "2025-09-21",
+            "priority": "medium"
+        },
+        {
+            "id": "t6",
+            "title": "Plan Outline",
+            "desc": "Draft project outline",
+            "subject": "SE Methods",
+            "priority": "low"
+        }
+    ],
+    "inProgress": [
+        {
+            "id": "t3",
+            "title": "Physics Report",
+            "desc": "Write up experiment results and analysis",
+            "subject": "Physics I",
+            "priority": "medium"
+        },
+        {
+            "id": "t4",
+            "title": "Literature Review",
+            "desc": "Summarize 3 papers",
+            "subject": "Research Methods",
+            "due": "2025-09-22",
+            "priority": "low"
+        },
+        {
+            "id": "t9",
+            "title": "Poster Draft",
+            "desc": "First draft for poster",
+            "subject": "Capstone",
+            "priority": "medium"
+        }
+    ],
+    "done": [
+        {
+            "id": "t5",
+            "title": "History Essay",
+            "desc": "1500-word essay on WW2",
+            "subject": "World History",
+            "due": "2025-09-15",
+            "priority": "high"
+        }
+    ]
+}

@@ -1,0 +1,150 @@
+{
+    "posts": [
+        {
+            "id": 1,
+            "title": "ISO Closing Time",
+            "content": "Hey guys, can anyone tell me what time the library closes on weekends? ...",
+            "author": "dark_king112",
+            "authorId": "user1",
+            "timestamp": "2025-09-01T12:00:00Z",
+            "isMyPost": false,
+            "comments": 5,
+            "category": "general"
+        },
+        {
+            "id": 2,
+            "title": "Study Group for Database Course",
+            "content": "Looking for study partners...",
+            "author": "tech_savvy99",
+            "authorId": "user2",
+            "timestamp": "2025-09-01T11:45:00Z",
+            "isMyPost": false,
+            "comments": 3,
+            "category": "question"
+        },
+        {
+            "id": 3,
+            "title": "Best Coffee Shop Near Campus",
+            "content": "Need recommendations for a good coffee shop...",
+            "author": "coffee_lover",
+            "authorId": "user3",
+            "timestamp": "2025-09-01T11:00:00Z",
+            "isMyPost": false,
+            "comments": 8,
+            "category": "general"
+        },
+        {
+            "id": 4,
+            "title": "Software Engineering Project Help",
+            "content": "Stuck on the project proposal...",
+            "author": "coding_ninja",
+            "authorId": "user4",
+            "timestamp": "2025-09-01T10:00:00Z",
+            "isMyPost": false,
+            "comments": 12,
+            "category": "question"
+        },
+        {
+            "id": 5,
+            "title": "My Experience with Web Dev",
+            "content": "Just finished the Web Development course and wanted to share...",
+            "author": "You",
+            "authorId": "currentUser",
+            "timestamp": "2025-09-01T10:30:00Z",
+            "isMyPost": true,
+            "comments": 2,
+            "category": "study-group"
+        },
+        {
+            "id": 101,
+            "title": "Feeling Overwhelmed with Assignments",
+            "content": "Lately I’ve been feeling overwhelmed with assignments and deadlines. I can’t focus, and I’m worried I’m falling behind. I don’t feel comfortable talking to my friends because I don’t want to be judged. Has anyone else felt this way? What helped you?",
+            "author": "Anonymous",
+            "authorId": "anon_user1",
+            "timestamp": "2025-09-01T14:00:00Z",
+            "isMyPost": true,
+            "commentCount": 4,
+            "category": "mental-health"
+        }
+    ],
+    "commentsByPost": {
+        "1": [
+            {
+                "id": 1,
+                "author": "library_helper",
+                "content": "The library closes at 10 PM on weekends...",
+                "timestamp": "2025-09-01T12:58:00Z"
+            },
+            {
+                "id": 2,
+                "author": "night_owl",
+                "content": "Actually it's 9 PM on Sundays.",
+                "timestamp": "2025-09-01T12:55:00Z"
+            }
+        ],
+        "2": [
+            {
+                "id": 3,
+                "author": "db_master",
+                "content": "I'm interested! What time works best?",
+                "timestamp": "2025-09-01T12:50:00Z"
+            },
+            {
+                "id": 4,
+                "author": "sql_learner",
+                "content": "Count me in too!",
+                "timestamp": "2025-09-01T12:48:00Z"
+            }
+        ],
+        "3": [
+            {
+                "id": 5,
+                "author": "coffee_expert",
+                "content": "Try \"Brew & Study\" near campus.",
+                "timestamp": "2025-09-01T12:20:00Z"
+            }
+        ],
+        "4": [
+            {
+                "id": 6,
+                "author": "se_alumni",
+                "content": "I took it last semester. DM me.",
+                "timestamp": "2025-09-01T11:35:00Z"
+            }
+        ],
+        "5": [
+            {
+                "id": 7,
+                "author": "web_dev_fan",
+                "content": "Thanks for sharing!",
+                "timestamp": "2025-09-01T11:20:00Z"
+            }
+        ],
+        "101": [
+            {
+                "id": 201,
+                "author": "Anonymous",
+                "content": "You’re not alone. I felt the same during exam season. Breaking work into small tasks and using a Pomodoro timer really helped me manage stress.",
+                "timestamp": "2025-09-01T14:15:00Z"
+            },
+            {
+                "id": 202,
+                "author": "Anonymous",
+                "content": "I understand how you feel. I started writing down 3 small goals per day instead of trying to finish everything at once. It feels less overwhelming.",
+                "timestamp": "2025-09-01T14:20:00Z"
+            },
+            {
+                "id": 203,
+                "author": "Anonymous",
+                "content": "It’s okay to struggle. Don’t be too hard on yourself. Try to take short breaks — even a walk outside or talking to someone you trust can help.",
+                "timestamp": "2025-09-01T14:25:00Z"
+            },
+            {
+                "id": 204,
+                "author": "Anonymous",
+                "content": "Thanks for sharing this. Just remember, asking for help is a sign of strength, not weakness.",
+                "timestamp": "2025-09-01T14:30:00Z"
+            }
+        ]
+    }
+}

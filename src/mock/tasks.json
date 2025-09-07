@@ -1,0 +1,47 @@
+[
+  {
+    "id": "t1",
+    "title": "Math Assignment",
+    "desc": "Complete exercises 1-10 on page 45",
+    "priority": "high",
+    "due": "2025-09-20",
+    "status": "todo",
+    "subject": "Calculus II"
+  },
+  {
+    "id": "t2",
+    "title": "Chem Quiz",
+    "desc": "Study chapters 3-5 for upcoming quiz",
+    "priority": "medium",
+    "due": "2025-09-21",
+    "status": "todo",
+    "subject": "Chemistry 101"
+  },
+  {
+    "id": "t3",
+    "title": "Physics Report",
+    "desc": "Write up experiment results and analysis",
+    "priority": "medium",
+    "due": "2025-09-18",
+    "status": "inProgress",
+    "subject": "Physics I"
+  },
+  {
+    "id": "t4",
+    "title": "Literature Review",
+    "desc": "Summarize 3 research papers",
+    "priority": "low",
+    "due": "2025-09-22",
+    "status": "inProgress",
+    "subject": "Research Methods"
+  },
+  {
+    "id": "t5",
+    "title": "History Essay",
+    "desc": "1500-word essay on WW2",
+    "priority": "high",
+    "due": "2025-09-15",
+    "status": "done",
+    "subject": "World History"
+  }
+]
